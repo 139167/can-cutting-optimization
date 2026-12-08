@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# 生成的中间结果
+data.txt
+regression_report.txt
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
